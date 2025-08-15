@@ -1,0 +1,20 @@
+<scroll-view class="container" scroll-y="true" style="height: 100vh;">
+  <block wx:for="{{images}}" wx:key="index">
+    <image
+      src="{{item}}"
+      class="list-image"
+      mode="aspectFill"
+      bindtap="onImageTap"
+      data-index="{{index}}"
+    />
+  </block>
+
+  <!-- 全屏预览弹窗 -->
+  <view wx:if="{{previewVisible}}" class="preview-mask" bindtap="closePreview">
+    <image
+      src="{{images[currentIndex]}}"
+      class="preview-image"
+      mode="aspectFit"
+    />
+  </view>
+</scroll-view>

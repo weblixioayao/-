@@ -1,0 +1,113 @@
+/**index.wxss**/
+page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.scrollarea {
+  flex: 1;
+  overflow-y: hidden;
+}
+/* 让轮播图宽度自适应屏幕 */
+swiper, swiper-item,swiper-item image {
+  display: block;
+}
+.nav{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.icon{
+  width: 170px;
+  height: 150px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+.icon image{
+  width: 100%;
+  display:block;
+}
+.icon text{
+  position: absolute;
+  height: 30px;
+  width: 100%;
+  left:0px;
+  bottom:0px;
+  background:rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  line-height: 30px;
+  text-align: center;
+}
+.marquee-container {
+  width: 100%;
+  max-width: 350px;
+  height: 40px;
+  overflow: hidden;
+  position: relative;
+  background-color: #fff8e1;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center; /* 垂直居中 */
+  padding: 0 15px;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.marquee-content {
+  white-space: nowrap;
+  position: absolute;
+  left: 0;
+  /* 去掉 top 和 transform */
+  font-size: 16px;
+  color: #ff9800;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  margin-right: 8px;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.modal-mask {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-container {
+  width: 280px;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.modal-content {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 20px;
+}
+.modal-content text{
+  font-size: 16px;
+  color: rgb(230, 85, 41);
+  margin-bottom: 20px;
+}
+.close-btn {
+  background-color: #409EFF;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 20px;
+  font-size: 14px;
+}

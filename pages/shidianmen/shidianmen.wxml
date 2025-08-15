@@ -1,0 +1,16 @@
+<!--pages/shidianmen/shidianmen.wxml-->
+<view class="content">
+  <view class="left">
+    <view wx:for="{{dataList}}" wx:for-index="i" wx:key="i" bindtap="active" data-i="{{item.index}}" class="{{act == item.index ? 'active' : ''}}">第{{item.index}}层</view>
+  </view>
+  <view class="right" wx:for="{{dataList}}" wx:for-index="i" wx:key="i" wx:if="{{act==item.index}}">
+      <view class="ceng">第{{item.index}}层</view>
+      <view class="guai">怪物：{{item.guai}}</view>
+      <view class="guai">打法：{{item.dafa?item.dafa:'暂无'}}</view>
+      <view class="guai">推荐套装：{{item.taozhuang?item.taozhuang:'暂无'}}</view>
+      <view class="img">
+        <image wx:for="{{item.img}}" wx:for-item="img" wx:key="img" src="{{img}}" mode="widthFix"/>
+      </view>
+      
+  </view>
+</view>

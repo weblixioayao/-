@@ -1,0 +1,9 @@
+<view class="container">
+  <image src="{{imgUrl}}" class="qrcode-image" mode="widthFix" bindtap="onImageTap"></image>
+  <view class="result" wx:if="{{result}}">
+    <text>点击放大长按保存:{{result}}</text>
+  </view>
+  <view class="explanation" wx:if="{{result}}">
+    <text>这是诛神接单群，打诛神的高手都在这里，没时间打诛神，快速拿诛神奖励。</text>
+  </view>
+</view>

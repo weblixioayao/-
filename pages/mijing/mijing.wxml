@@ -1,0 +1,29 @@
+<view class="container">
+  <block wx:for="{{bossList}}" wx:key="index">
+    <view class="card">
+      <image 
+        src="{{item.imageUrl}}" 
+        class="boss-image" 
+        mode="aspectFill" 
+        bindtap="previewImage" 
+        bindlongpress="saveImage" 
+        data-src="{{item.imageUrl}}"
+      ></image>
+
+      <view class="info-container">
+        <view class="info-item">
+          <text class="label">大boss：</text>
+          <text class="value">{{item.bigBoss}}</text>
+        </view>
+        <view class="info-item">
+          <text class="label">小boss：</text>
+          <text class="value">{{item.smallBoss}}</text>
+        </view>
+        <view class="info-item">
+          <text class="label">地点：</text>
+          <text class="value">{{item.location}}</text>
+        </view>
+      </view>
+    </view>
+  </block>
+</view>

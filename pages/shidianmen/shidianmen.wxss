@@ -1,0 +1,66 @@
+/* pages/shidianmen/shidianmen.wxss */
+.content{
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://mmbiz.qpic.cn/sz_mmbiz_jpg/jicg5WN7869TrofM7lPIw576kLonF6uyFOmsThmqH4M9FtbKjwrVNh1kfT3PicI0kibFFEOiaP4vYgkpbJoSwjibO1w/640?wx_fmt=jpeg&from=appmsg');
+  background-size:cover;
+  background-position: center;
+}
+.content .left{
+  width:100px;
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+  overflow: auto;
+  margin-top: 5vh;
+  border-radius: 5px;
+}
+.content .left view{
+  width: 100%;
+  display: flex;
+  height: 50px;
+  line-height: 50px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: rgb(177, 177, 177);
+  border-bottom: 1px solid #fff;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+.content .left .active{
+  background-color: rgba(255, 255, 255, 0.5);
+  color: rgb(16, 112, 221);
+  font-size: 20px;
+  font-weight: bold;
+}
+.content .right{
+  flex: 1;
+  height: 100vh;
+  padding: 20px 20px;
+  box-sizing: border-box;
+  background:rgba(255, 255, 255, 0.6);
+  overflow: auto;
+}
+.content .right .img{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.content .right .ceng{
+  text-align: center;
+  font-size: 24px;
+  line-height: 38px;
+  height: 38px;
+  color: rgb(64, 82, 240);
+}
+.content .right .img image{
+  width: 220px;
+  margin: 0 auto;
+}
+.content .right .guai{
+  font-size: 20px;
+  line-height: 34px;
+  color: rgb(32, 32, 32);
+  margin-bottom: 10px;
+}

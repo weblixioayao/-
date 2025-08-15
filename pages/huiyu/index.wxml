@@ -1,0 +1,21 @@
+<!--pages/huiyu/index.wxml-->
+<view>
+  <view class='taozhuang' wx:for="{{taozhuangList}}" wx:for-item="taozhuang" wx:key="name">
+    <text class="taozhuangName">{{taozhuang.name}}</text>
+    <view class="hunyus">
+      <view class='hunyu' wx:for="{{taozhuang.hunyu}}" wx:for-item="hunyu" wx:for-index="hunyuIndex" wx:key="hunyuIndex">
+        <image wx:if="{{taozhuang.dengji[hunyuIndex] == 1}}" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/jicg5WN7869TrofM7lPIw576kLonF6uyFI3DopuxSN10zpHqZj4UcvGwyCGKRnca98eesvan0qCReJBpM2XqeUA/640?wx_fmt=jpeg&amp;from=appmsg" mode="widthFix"/>
+        <image wx:if="{{taozhuang.dengji[hunyuIndex] == 0}}" src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/jicg5WN7869TrofM7lPIw576kLonF6uyFUJdT5iaR6WHdt0T9ibs5Lut3nF1dABAvVdktMlwAhnMGYiahibIINUL9icw/640?wx_fmt=jpeg&amp;from=appmsg" mode="widthFix"/>
+        <text class='hunyuName'>{{hunyu}}</text>
+      </view>
+    </view>
+    <view class="xiaoguo">
+      <text>二件套：{{taozhuang.effects.twoPiece}}</text>
+      <view></view>
+      <text>四件套：{{taozhuang.effects.fourPiece}}</text>
+    </view>
+    <view class="xiaoguo zhongjie">
+      总结：{{taozhuang.zhongjie}}
+    </view>
+  </view>
+</view>
